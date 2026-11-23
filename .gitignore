@@ -102,3 +102,5 @@ ENV/
 
 old/*
 dicella/*
+
+!notebook_solutions/atoms.log
